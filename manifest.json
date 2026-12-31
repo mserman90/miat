@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Tarım Bakanlığı EBYS Giden Evrak Miat Takipçisi",
+  "version": "1.0.0",
+  "description": "EBYS giden evraklarının gönderilen kişi veya kurum tarafından en son cevaplanma süresine (Miat) kaç gün ve saat kaldığını canlı olarak takip eder.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "alarms",
+    "notifications",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://e-belge.tarim.gov.tr/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "EBYS Miat Takipçisi",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://e-belge.tarim.gov.tr/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ]
+}
