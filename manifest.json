@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Tarım Bakanlığı EBYS Giden Evrak Miat Takipçisi",
+  "name": "Giden Evrak Miat Takipçisi",
   "version": "1.0.0",
-  "description": "EBYS giden evraklarının gönderilen kişi veya kurum tarafından en son cevaplanma süresine (Miat) kaç gün ve saat kaldığını canlı olarak takip eder.",
+  "description": "Giden evrakların en son cevaplanma süresine (Miat) kaç gün ve saat kaldığını canlı olarak takip eder.",
   "permissions": [
     "activeTab",
     "storage",
@@ -18,7 +18,7 @@
   },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "EBYS Miat Takipçisi",
+    "default_title": "Giden Evrak Miat Takipçisi",
     "default_icon": {
       "16": "icons/icon16.png",
       "48": "icons/icon48.png",

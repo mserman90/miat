@@ -1,4 +1,4 @@
-// Tarım Bakanlığı EBYS Giden Evrak Miat Takipçisi - Background Service Worker v1.0
+// Giden Evrak Miat Takipçisi - Background Service Worker v1.0
 // Periyodik miat kontrolü, rozet (badge) güncelleme ve masaüstü bildirimleri
 
 const STORAGE_KEY = "ebysMiatRecords";
